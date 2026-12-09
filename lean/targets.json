@@ -24,6 +24,30 @@
           "value": "这个不等式检验局部迹距离收缩能否在任意辅助系统下统一控制量子条件相关性。若界成立，则可通过迭代得到满足该局部严格收缩条件的 Y 形信道所生成矩阵乘积密度算符的指数衰减。"
         }
       },
+      "review": {
+        "boundary_cases": "The one-dimensional input convention uses the real supremum of the empty set. Zero-dimensional state carriers make the associated state quantifiers empty.",
+        "correspondence": {
+          "conclusion": "A single real eta less than one, for the fixed channel, bounds the contraction simultaneously for all A, B, and input states.",
+          "correspondence": "Finite dimensions are represented by Fin carriers. Partial traces and an index reassociation implement the two terms in (36). Kraus operators on C are extended by the identity on AB.",
+          "definitions": "Finite-dimensional density operators, standard unnormalized trace norm, partial traces and the finite Kraus representation of a CPTP map.",
+          "hypotheses": "The input channel is trace preserving and completely positive and its local trace-norm coefficient is less than one.",
+          "reviewer": "site-review-0vF0Yn98BSmWFGK1TpqiJukEaVPxYQlwtas3zyO-y44",
+          "scope": "The registration is the full trace-norm tripartite Conjecture III.2. Conjecture III.1, quantum strong DPI coefficient questions, and the entropic trivial-B question have their own scopes.",
+          "source_statement": "arXiv:2010.14682v3, p. 17, Conjecture III.2, equations (47)–(48), and p. 14, Definition 2, equation (36)."
+        },
+        "dependencies": "The fixed paper and Mathlib matrix and real analysis. The later proof evidence additionally uses the fixed TrureTuring result.",
+        "domains": "All finite-dimensional complex systems and CPTP maps between them, represented with finite Kraus families.",
+        "evidence": {
+          "audit_sha256": "c265ba71c7f754c04ce5c5d7b477861a8f06e1a17a0365fe0591861339862e46",
+          "owner_pull_request": 1,
+          "proposal_sha256": "26cefdb2813427dc60dffe42b324d56840722044c77419f698debde308e416ee"
+        },
+        "nonvacuity": "A qubit measurement with recorded random Z or X basis and outcome is locally strictly contractive. A flagged Bell-state mixture has input trace-norm CMI one and output trace-norm CMI at least one.",
+        "preparer": "site-publication-49547ca7f952d76db7fc22fd43830ff3adef305c",
+        "reviewer": "site-review-0vF0Yn98BSmWFGK1TpqiJukEaVPxYQlwtas3zyO-y44",
+        "source_sha256": "6392cce368906d22cdd83b5686b4e55a50d47ab2d89a4624e8249aeb62583877",
+        "target_digest": "56cc1028c641f814afa896d57ce02090c26c1ce581991dd859f94213e4d950c6"
+      },
       "source": {
         "authors": [
           "Chi-Fang (Anthony) Chen",
@@ -36,7 +60,7 @@
         "revision": "49547ca7f952d76db7fc22fd43830ff3adef305c",
         "sha256": "6392cce368906d22cdd83b5686b4e55a50d47ab2d89a4624e8249aeb62583877"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "56cc1028c641f814afa896d57ce02090c26c1ce581991dd859f94213e4d950c6"
     }
   }
