@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A zero-dimensional carrier has no trace-one matrix.",
+      "clause": "density-and-trace-norm",
+      "conclusion": "The definition implements the norm used in equations (36), (47), and (48).",
+      "definitions": "The complex CStarMatrix order is positive semidefinite order. The trace is constrained to one. The continuous functional calculus gives the positive square root of the adjoint product.",
+      "dependencies": "Mathlib CStarMatrix, matrix order, and continuous functional calculus.",
+      "hypotheses": "The trace norm is unnormalized. Density states may be singular.",
+      "nonvacuity": "Rank-one projectors are allowed.",
+      "quantifiers": "The density carrier is defined for finite matrix indices. The state quantifier in the proposition uses product indices.",
+      "scope_and_credit": "Definition 2, arXiv:2010.14682v3, p. 14.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In dimension one there is a unique state, so the ratio set is empty and Real.sSup_empty gives zero.",
+      "clause": "local-contraction",
+      "conclusion": "The coefficient occurs in the antecedent of the uniform bound.",
+      "definitions": "The channel action is the finite sum of Kraus conjugations. The real sSup is applied to output distance divided by input distance.",
+      "dependencies": "Mathlib real conditional completeness, matrix operations and the trace norm above.",
+      "hypotheses": "The target tests the strict inequality for the local coefficient defined by this supremum.",
+      "nonvacuity": "The four-outcome channel in the fixed TrureTuring result has coefficient at most one over the square root of two.",
+      "quantifiers": "The ratio ranges over all ordered pairs of unequal trace-one positive semidefinite input matrices.",
+      "scope_and_credit": "Chen, Kato, and Brandão, equation (47) on p. 17.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One-dimensional auxiliary systems are included. In particular, trivial B yields the trace-norm bipartite quantity.",
+      "clause": "conditional-mutual-information",
+      "conclusion": "The first norm is that of the ABC deviation from A tensor BC. The second is that of the AB deviation from A tensor B, with the sign in (36).",
+      "definitions": "Tracing out C gives AB. Further traces give A and B. Reassociating and tracing out A gives BC. The inverse reassociation puts the Kronecker product on the original indices.",
+      "dependencies": "Finite partial traces and Mathlib Kronecker products.",
+      "hypotheses": "The proposition starts with a tripartite density operator and applies a CPTP channel to C.",
+      "nonvacuity": "The input state of the fixed counterexample has trace-norm CMI equal to one.",
+      "quantifiers": "The function evaluates the input and the output tripartite matrices with their respective systems C and C′.",
+      "scope_and_credit": "Chen, Kato, and Brandão, Definition 2 and equation (36).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero-dimensional input or auxiliaries leave no input state. A channel from positive input dimension to zero output dimension cannot obey Kraus completeness.",
+      "clause": "channel-and-uniform-bound",
+      "conclusion": "The output trace-norm CMI is at most eta times the input trace-norm CMI. The target states the affirmative conjecture, so a checked negation settles it.",
+      "definitions": "Kraus completeness is the trace-preservation condition. The Kraus form is completely positive. Tensoring each Kraus matrix with the identity on AB gives the intended extended map.",
+      "dependencies": "The density, Kraus, local coefficient, and trace-norm CMI definitions in the frozen target.",
+      "hypotheses": "Input and output dimensions can differ. Only strict local trace-norm contraction and CPTP are required.",
+      "nonvacuity": "The fixed counterexample uses dimensions A = B = C = 2, C′ = 4. It satisfies the channel hypotheses and has output trace-norm CMI at least one.",
+      "quantifiers": "Channel and local hypothesis precede the existential eta. Both auxiliary dimensions and all states are quantified after eta.",
+      "scope_and_credit": "Chen, Kato, and Brandão, equation (48). The subsequent refutation belongs to the cited TrureTuring development.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "26cefdb2813427dc60dffe42b324d56840722044c77419f698debde308e416ee",
+  "repository": "lean4human/L4H-20261209-020009-1DDE-ChenKatoBrandaoTraceNormCMIContraction",
+  "reviewer_operation": "site-review-0vF0Yn98BSmWFGK1TpqiJukEaVPxYQlwtas3zyO-y44",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The original conjecture supplies both the strict local hypothesis and the order of the channel, uniform factor, auxiliaries, and input-state quantifiers. Definition 2 fixes both terms of the trace-norm CMI. The frozen English statement, decoded English and Chinese publication statements, and official Lean target agree on these points. Conjecture III.2 appears in v1 and is retained in the cited v3. The bounds for special channel families and Proposition III.5 leave the uniform tripartite assertion as a conjecture in that source.",
+  "source_digest": "6392cce368906d22cdd83b5686b4e55a50d47ab2d89a4624e8249aeb62583877",
+  "target_id": "proposition"
+}
